@@ -1,0 +1,67 @@
+.Main {
+  min-height: 60vh;
+  min-width: 45vh;
+  background-image: linear-gradient(45deg, #2f4680, #106cf5);
+  border-radius: 1.2cm;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: center;
+  gap: 12px;
+  padding: 1.5cm;
+  border-radius: 1.2cm;
+}
+
+.search-bar input {
+  height: 50px;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  padding-left: 25px;
+  color: #626262;
+  background: #ebfffc;
+  font-size: 18px;
+}
+
+.search-bar img {
+  width: 50px;
+  padding: 15px;
+  border-radius: 50%;
+  background: #ebfffc;
+  cursor: pointer;
+}
+
+.weather-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  font-weight: bold;
+}
+
+p {
+  color: #ebfffc;
+  font-size: 25px;
+}
+
+.more-info {
+  display: flex;
+  flex-direction: row;
+  padding: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 200px;
+}
+
+span {
+  font-size: larger;
+  color: #ebfffc;
+  font-weight: bold;
+}
+
+.weather-icon img {
+  height: 300px;
+}
